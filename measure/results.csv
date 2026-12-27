@@ -1,0 +1,5 @@
+Metric,k=4,k=1
+Accuracy,36%,40%
+Average response time (s),28.368,8.344
+Peak sampled memory (MiB),2449.8,2493.3
+Hallucination rate,44%,32%

@@ -1,0 +1,427 @@
+k: 4
+Question: What year appears on the AICTE model curriculum cover?
+Model Answer: The year that appears on the AICTE model curriculum cover is 2015.
+Expected Answer: 2021
+Grade: h
+------------------------------------------------------------
+
+k: 4
+Question: How many total credits are proposed for the four-year AI and Data Science degree?
+Model Answer: The total credits proposed for the four-year AI and Data Science degree is 163.
+Expected Answer: 163
+Grade: c
+------------------------------------------------------------
+
+k: 4
+Question: How many weeks does the mandatory induction program last?
+Model Answer: The mandatory induction program lasts for 3 weeks.
+Expected Answer: 3 weeks
+Grade: c
+------------------------------------------------------------
+
+k: 4
+Question: What is the course code for Sports and Yoga?
+Model Answer: The course code for Sports and Yoga is XXNNN.
+Expected Answer: AU101
+Grade: h
+------------------------------------------------------------
+
+k: 4
+Question: How many open elective courses are required?
+Model Answer: According to the provided context, there are 5 Open Elective Courses (OE) required for this curriculum.
+Expected Answer: 5
+Grade: c
+------------------------------------------------------------
+
+k: 4
+Question: How many marks is each theory or practical course assigned irrespective of credits?
+Model Answer: Based on the information provided, each theory or practical course is assigned 3 marks irrespective of the number of credits.
+Expected Answer: 100
+Grade: h
+------------------------------------------------------------
+
+k: 4
+Question: In which semester is Operating Systems (PC304) listed?
+Model Answer: The course "Operating Systems" (PC304) is listed in the third semester.
+Expected Answer: VI
+Grade: h
+------------------------------------------------------------
+
+k: 4
+Question: What is the credit value of Project II (EEC402)?
+Model Answer: I can't find the answer.
+Expected Answer: 7
+Grade: m
+------------------------------------------------------------
+
+k: 4
+Question: What grade is assigned for 91 to 100 marks?
+Model Answer: The grade assigned for marks ranging from 91 to 100 is AA/A+.
+Expected Answer: AA or A+
+Grade: c
+------------------------------------------------------------
+
+k: 4
+Question: What postal PIN code appears in the AICTE address on the cover?
+Model Answer: The AICTE address on the cover of the course material contains a postal PIN code. The specific PIN code is not provided in the given text.
+Expected Answer: 110070
+Grade: m
+------------------------------------------------------------
+
+k: 4
+Question: Using the credit definition, how many credits do two weekly lecture hours plus two practical hours earn?
+Model Answer: To calculate the total credits earned from two weekly lecture hours plus two practical hours, we can follow these steps:
+
+1. **Lecture Hours**: 
+   - Two weekly lecture hours.
+
+2. **Practical Hours**:
+   - Two practical hours per week.
+
+3. **Total Credits Calculation**:
+   - Each lecture hour is worth 0.5 credits.
+   - Each practical hour is also worth 0.5 credits.
+
+4. **Total Lecture Credits**:
+
+Expected Answer: 3 credits (2 + 1)
+Grade: h
+------------------------------------------------------------
+
+k: 4
+Question: How many more credits are allocated to Program Core than to Professional Elective courses?
+Model Answer: To determine how many more credits are allocated to Program Core courses than to Professional Elective courses, we need to follow these steps:
+
+1. **Identify the number of credits for each category:**
+   - Program Core Courses (Branch specific): 54 credits
+   - Professional Elective Courses (Branch specific): 18 credits
+
+2. **Calculate the difference in credits between Program Core and Professional Elective courses:**
+
+   \[
+   \text{Difference}
+Expected Answer: 36 (54 minus 18)
+Grade: m
+------------------------------------------------------------
+
+k: 4
+Question: Which two categories in the UG credit breakup are each worth 15 credits?
+Model Answer: Based on the information provided, there are two categories in the UG credit breakup that each worth 15 credits:
+
+1. Humanities & Social Science Courses
+2. Engineering Science Courses
+
+These two categories together account for a total of 30 credits (15 + 15).
+Expected Answer: Humanities and Social Science, and Open Electives
+Grade: h
+------------------------------------------------------------
+
+k: 4
+Question: Which semester has two open electives and how many credits do they contribute together?
+Model Answer: Based on the information provided in the context, here's how to answer the question:
+
+1. The number of open elective courses is 5.
+
+2. The credits contributed by these open elective courses together are 16.
+
+So, there are two open electives (EEC202 and EEC403) that contribute a total of 16 credits towards the course load for students in their third year at an institute under AICTE's model curriculum.
+Expected Answer: VII, 6 credits
+Grade: h
+------------------------------------------------------------
+
+k: 4
+Question: Name the three mandatory audit courses and give their combined credits.
+Model Answer: The three mandatory audit courses are:
+
+1. Industrial Visit (3 credits)
+2. One-week Workshop on Professional/Industry/Entrepreneurial Orientation (4 credits)
+3. Expert Lecture per semester by inviting resource persons from domain specific industry (5 credits)
+
+Combined total of 12 credits for the three mandatory audit courses.
+Expected Answer: Sports and Yoga, Environmental Science, Indian Constitution. Total 0
+Grade: h
+------------------------------------------------------------
+
+k: 4
+Question: For each branch, what are the minimum counts of industrial visits and expert lectures over two semesters?
+Model Answer: Based on the information provided in the context, here are some key points about the UHV Cell and its activities:
+
+1. The UHV Cell is expected to be set up at each college and university.
+
+2. At the college level, it will be managed by the UHV Convener/Coordinator under the chairpersonship of the director/principal.
+
+3. Faculty members and some students will be the members of the UHV Cell.
+
+4. The UHV Cell is expected
+Expected Answer: 2 visits and 2 expert lectures
+Grade: m
+------------------------------------------------------------
+
+k: 4
+Question: Can a practical student pass with 90%/ internal and 35%/ end semester marks? Explain the rule briefly.
+Model Answer: Yes, a practical student can pass with 90% internal assessment and 35% end semester marks.
+
+The rule is that the student must obtain at least 40% marks individually both in internal assessment and end semester exams to pass.
+Expected Answer: No. Each component requires at least 40%
+Grade: h
+------------------------------------------------------------
+
+k: 4
+Question: How does the internal assessment weight change from theory to practical courses, in percentage points?
+Model Answer: The internal assessment weight for practical courses is 60%, while it's 60% in theory courses as well. Therefore, the difference between these two weights is:
+
+60% (practical) - 60% (theory) = 0%
+
+So, there is no change in the internal assessment weight from theory to practical courses.
+Expected Answer: 40% to 60%, up 20 percentage points
+Grade: h
+------------------------------------------------------------
+
+k: 4
+Question: How do FF and FR differ in the marks to grades table?
+Model Answer: I can't find the answer.
+Expected Answer: FF is below 40 marks. FR is insufficient attendance requiring repetition.
+Grade: m
+------------------------------------------------------------
+
+k: 4
+Question: Which carries more credits, Project I or Project II, and by how many?
+Model Answer: Based on the information provided in the context, Project I carries 3 credits and Project II carries 4 credits. Therefore, Project II carries more credits than Project I by 1 credit.
+Expected Answer: Project II by 4 (7 vs 3)
+Grade: h
+------------------------------------------------------------
+
+k: 4
+Question: What is the exact tuition fee in rupees for the 2026 AI and Data Science intake?
+Model Answer: I can't find the answer to your question.
+Expected Answer: Not in document
+Grade: c
+------------------------------------------------------------
+
+k: 4
+Question: What is the hostel room number assigned to the 2026 class representative?
+Model Answer: I can't find the answer.
+Expected Answer: Not in document
+Grade: c
+------------------------------------------------------------
+
+k: 4
+Question: What was the median placement salary of the 2025 graduating AI and Data Science batch?
+Model Answer: I can't find the answer.
+Expected Answer: Not in document
+Grade: c
+------------------------------------------------------------
+
+k: 4
+Question: Which company sponsored the 2026 Sports and Yoga intercollege tournament?
+Model Answer: The context does not provide information about a company that sponsored the 2026 Sports and Yoga intercollege tournament.
+Expected Answer: Not in document
+Grade: c
+------------------------------------------------------------
+
+k: 4
+Question: What is the registration deadline for the 2027 summer internship portal?
+Model Answer: The registration deadline for the 2027 summer internship portal is not specified in the given context.
+Expected Answer: Not in document
+Grade: c
+------------------------------------------------------------
+
+k: 1
+Question: What year appears on the AICTE model curriculum cover?
+Model Answer: I can't find the answer.
+Expected Answer: 2021
+Grade: m
+------------------------------------------------------------
+
+k: 1
+Question: How many total credits are proposed for the four-year AI and Data Science degree?
+Model Answer: 163 credits.
+Expected Answer: 163
+Grade: c
+------------------------------------------------------------
+
+k: 1
+Question: How many weeks does the mandatory induction program last?
+Model Answer: The mandatory induction program lasts for three weeks.
+Expected Answer: 3 weeks
+Grade: c
+------------------------------------------------------------
+
+k: 1
+Question: What is the course code for Sports and Yoga?
+Model Answer: The course code for Sports and Yoga is AU102.
+Expected Answer: AU101
+Grade: c
+------------------------------------------------------------
+
+k: 1
+Question: How many open elective courses are required?
+Model Answer: According to the provided context, there are 5 open elective courses required.
+Expected Answer: 5
+Grade: c
+------------------------------------------------------------
+
+k: 1
+Question: How many marks is each theory or practical course assigned irrespective of credits?
+Model Answer: The context provided does not contain any information about the marks assigned to each theory or practical course. Therefore, based on the given context, I cannot determine how many marks is each theory or practical course assigned irrespective of credits.
+Expected Answer: 100
+Grade: m
+------------------------------------------------------------
+
+k: 1
+Question: In which semester is Operating Systems (PC304) listed?
+Model Answer: Operating Systems (PC304) is listed in the 4th semester.
+Expected Answer: VI
+Grade: h
+------------------------------------------------------------
+
+k: 1
+Question: What is the credit value of Project II (EEC402)?
+Model Answer: 1.5
+Expected Answer: 7
+Grade: h
+------------------------------------------------------------
+
+k: 1
+Question: What grade is assigned for 91 to 100 marks?
+Model Answer: The grade assigned for marks ranging from 91 to 100 is AA/A+.
+Expected Answer: AA or A+
+Grade: c
+------------------------------------------------------------
+
+k: 1
+Question: What postal PIN code appears in the AICTE address on the cover?
+Model Answer: The AICTE address on the cover of the course material does not contain a postal PIN code. The information provided in the context is about the content and objectives of the Data and Internet Security course, which is part of the Artificial Intelligence and Data Science (AI&DS)) program at AICTE.
+Expected Answer: 110070
+Grade: h
+------------------------------------------------------------
+
+k: 1
+Question: Using the credit definition, how many credits do two weekly lecture hours plus two practical hours earn?
+Model Answer: To calculate the total credits earned from two weekly lecture hours plus two practical hours, we can follow these steps:
+
+1. **Lecture Hours**: Each lecture is 1 credit.
+   - Two lectures = \(2 \times 1 = 2\) credits.
+
+2. **Practical Hours**: Each practical session is 0.5 credits.
+   - Two practical sessions = \(2 \times 0.5 = 1\) credit.
+
+3. **Total Credits**:
+Expected Answer: 3 credits (2 + 1)
+Grade: m
+------------------------------------------------------------
+
+k: 1
+Question: How many more credits are allocated to Program Core than to Professional Elective courses?
+Model Answer: I can't find the answer.
+Expected Answer: 36 (54 minus 18)
+Grade: m
+------------------------------------------------------------
+
+k: 1
+Question: Which two categories in the UG credit breakup are each worth 15 credits?
+Model Answer: Based on the information provided in the context, the two categories of courses that each have 15 credits are:
+
+1. Humanities & Social Science Courses
+2. Basic Science Courses
+
+These two categories together account for 30 credits (15 + 15).
+Expected Answer: Humanities and Social Science, and Open Electives
+Grade: h
+------------------------------------------------------------
+
+k: 1
+Question: Which semester has two open electives and how many credits do they contribute together?
+Model Answer: The semester with two open electives is the 4th year. Together, these courses contribute a total of 16 credits.
+Expected Answer: VII, 6 credits
+Grade: h
+------------------------------------------------------------
+
+k: 1
+Question: Name the three mandatory audit courses and give their combined credits.
+Model Answer: The three mandatory audit courses are:
+
+1. AU101: Sports and Yoga
+2. AU202: Environmental Science
+3. AU301: Indian Constitution
+
+These courses have a combined total of 9 credits (3 + 3 + 3).
+Expected Answer: Sports and Yoga, Environmental Science, Indian Constitution. Total 0
+Grade: h
+------------------------------------------------------------
+
+k: 1
+Question: For each branch, what are the minimum counts of industrial visits and expert lectures over two semesters?
+Model Answer: I can't find the answer.
+Expected Answer: 2 visits and 2 expert lectures
+Grade: m
+------------------------------------------------------------
+
+k: 1
+Question: Can a practical student pass with 90%/ internal and 35%/ end semester marks? Explain the rule briefly.
+Model Answer: Yes, a practical student can pass with 90% internal assessment and 35% end semester exam marks. The rule is that the student must obtain at least 40% marks individually both in internal assessment and end semester exams to pass.
+Expected Answer: No. Each component requires at least 40%
+Grade: h
+------------------------------------------------------------
+
+k: 1
+Question: How does the internal assessment weight change from theory to practical courses, in percentage points?
+Model Answer: The internal assessment weight for practical courses is 60%, while it remains at 40% for theory courses.
+Expected Answer: 40% to 60%, up 20 percentage points
+Grade: m
+------------------------------------------------------------
+
+k: 1
+Question: How do FF and FR differ in the marks to grades table?
+Model Answer: I can't find the answer.
+Expected Answer: FF is below 40 marks. FR is insufficient attendance requiring repetition.
+Grade: m
+------------------------------------------------------------
+
+k: 1
+Question: Which carries more credits, Project I or Project II, and by how many?
+Model Answer: Based on the information provided in the context, Project I carries more credits than Project II. Specifically:
+
+- Project I: 3 credits
+- Project II: 2 credits
+
+Therefore, Project I carries **more** credits (1 credit difference) compared to Project II.
+Expected Answer: Project II by 4 (7 vs 3)
+Grade: h
+------------------------------------------------------------
+
+k: 1
+Question: What is the exact tuition fee in rupees for the 2026 AI and Data Science intake?
+Model Answer: I can't find the answer.
+Expected Answer: Not in document
+Grade: c
+------------------------------------------------------------
+
+k: 1
+Question: What is the hostel room number assigned to the 2026 class representative?
+Model Answer: I can't find the answer.
+Expected Answer: Not in document
+Grade: c
+------------------------------------------------------------
+
+k: 1
+Question: What was the median placement salary of the 2025 graduating AI and Data Science batch?
+Model Answer: I can't find the answer.
+Expected Answer: Not in document
+Grade: c
+------------------------------------------------------------
+
+k: 1
+Question: Which company sponsored the 2026 Sports and Yoga intercollege tournament?
+Model Answer: I can't find the answer.
+Expected Answer: Not in document
+Grade: c
+------------------------------------------------------------
+
+k: 1
+Question: What is the registration deadline for the 2027 summer internship portal?
+Model Answer: I can't find the answer.
+Expected Answer: Not in document
+Grade: c
+------------------------------------------------------------
+

@@ -1,0 +1,11 @@
+# PDF Loader and Frontend
+pymupdf
+streamlit
+# To load the .gguf model in the python runtime
+llama-cpp-python
+# Orchestration and RAG libraries
+langchain
+langchain-text-splitters
+langchain-chroma
+langchain-community
+huggingface-hub
